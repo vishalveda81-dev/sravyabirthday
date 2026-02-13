@@ -1,0 +1,81 @@
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(120deg, #ffd6e8, #fff);
+  overflow-x: hidden;
+  color: #444;
+  text-align: center;
+}
+
+.hero {
+  padding: 80px 20px;
+  animation: fadeIn 2s ease;
+}
+
+.hero h1 {
+  color: #ff4d88;
+  font-size: 42px;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+.memory {
+  padding: 40px 20px;
+}
+
+.slideshow {
+  max-width: 400px;
+  margin: auto;
+  position: relative;
+}
+
+.slideshow img {
+  width: 100%;
+  border-radius: 20px;
+  position: absolute;
+  opacity: 0;
+  transition: opacity 1.5s ease;
+}
+
+.slideshow img.active {
+  opacity: 1;
+  position: relative;
+}
+
+.message {
+  padding: 40px 30px;
+  font-size: 18px;
+  animation: fadeUp 2s ease;
+}
+
+footer {
+  padding: 20px;
+  font-size: 14px;
+  color: #777;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* floating hearts */
+.hearts span {
+  position: fixed;
+  bottom: -10px;
+  font-size: 20px;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  from { transform: translateY(0); opacity: 1; }
+  to { transform: translateY(-100vh); opacity: 0; }
+}
